@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light palette — gray-blue -->
+    <color name="primary">#4A7FA5</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#CBE6F7</color>
+    <color name="on_primary_container">#001E30</color>
+    <color name="secondary">#526070</color>
+    <color name="surface">#F4F7FA</color>
+    <color name="background">#EDF1F5</color>
+    <color name="on_surface">#1A1D1F</color>
+
+    <!-- Dark palette — gray-blue -->
+    <color name="primary_dark">#8AC4E8</color>
+    <color name="on_primary_dark">#00344F</color>
+    <color name="primary_container_dark">#1A4F6E</color>
+    <color name="on_primary_container_dark">#CBE6F7</color>
+    <color name="secondary_dark">#8EAABB</color>
+    <color name="surface_dark">#1A1D20</color>
+    <color name="background_dark">#121416</color>
+    <color name="on_surface_dark">#E2E5E8</color>
+</resources>

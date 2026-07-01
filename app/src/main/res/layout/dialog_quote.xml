@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_rounded"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Today's Wisdom"
+        android:textSize="13sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.15"
+        android:textColor="#888888" />
+
+    <TextView
+        android:id="@+id/tvQuoteText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textSize="20sp"
+        android:lineSpacingMultiplier="1.4"
+        android:textColor="#1A1A1A"
+        android:textStyle="italic" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="— Mustafa Kemal Atatürk"
+        android:textSize="13sp"
+        android:textColor="#888888" />
+
+    <Button
+        android:id="@+id/btnCloseQuote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="Close"
+        style="@style/Widget.Material3.Button.OutlinedButton" />
+
+</LinearLayout>
